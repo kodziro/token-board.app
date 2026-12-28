@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif">
+<title>Token board template, 5 tokens</title>
+<rect width="612" height="792" fill="#fff"/>
+<path d="M54 298L558 298L558 50L54 50Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="72" y="90" font-size="24" font-weight="700" fill="#000000" stroke="none">I am working for:</text>
+<text x="72" y="116" font-size="12" fill="#4c4c4c" stroke="none">Name</text>
+<path d="M108 118L324 118" stroke="#4c4c4c" stroke-width="1"/>
+<text x="72" y="146" font-size="12" fill="#4c4c4c" stroke="none">I earn a star when I</text>
+<path d="M184 148L414 148" stroke="#4c4c4c" stroke-width="1"/>
+<path d="M436 168L540 168L540 64L436 64Z" stroke="#000000" stroke-width="2"/>
+<text x="460" y="120" font-size="12" fill="#737373" stroke="none">My reward</text>
+<path d="M114 192C137.2 192 156 210.8 156 234C156 257.2 137.2 276 114 276C90.8 276 72 257.2 72 234C72 210.8 90.8 192 114 192Z" stroke="#000000" stroke-width="2"/>
+<text x="109.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">1</text>
+<path d="M210 192C233.2 192 252 210.8 252 234C252 257.2 233.2 276 210 276C186.8 276 168 257.2 168 234C168 210.8 186.8 192 210 192Z" stroke="#000000" stroke-width="2"/>
+<text x="205.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">2</text>
+<path d="M306 192C329.2 192 348 210.8 348 234C348 257.2 329.2 276 306 276C282.8 276 264 257.2 264 234C264 210.8 282.8 192 306 192Z" stroke="#000000" stroke-width="2"/>
+<text x="301.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">3</text>
+<path d="M402 192C425.2 192 444 210.8 444 234C444 257.2 425.2 276 402 276C378.8 276 360 257.2 360 234C360 210.8 378.8 192 402 192Z" stroke="#000000" stroke-width="2"/>
+<text x="397.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">4</text>
+<path d="M498 192C521.2 192 540 210.8 540 234C540 257.2 521.2 276 498 276C474.8 276 456 257.2 456 234C456 210.8 474.8 192 498 192Z" stroke="#000000" stroke-width="2"/>
+<text x="493.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">5</text>
+<text x="54" y="324" font-size="13" font-weight="700" fill="#000000" stroke="none">Cut out the stars</text>
+<text x="166" y="324" font-size="11" fill="#4c4c4c" stroke="none">Give one for each success. (There are spares.)</text>
+<path d="M92 338C112.99 338 130 355.01 130 376C130 396.99 112.99 414 92 414C71.01 414 54 396.99 54 376C54 355.01 71.01 338 92 338Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M92 350.54L100.04 366.83L118.02 369.45L105.01 382.13L108.08 400.03L92 391.58L75.92 400.03L78.99 382.13L65.98 369.45L83.96 366.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M177.6 338C198.59 338 215.6 355.01 215.6 376C215.6 396.99 198.59 414 177.6 414C156.61 414 139.6 396.99 139.6 376C139.6 355.01 156.61 338 177.6 338Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M177.6 350.54L185.64 366.83L203.62 369.45L190.61 382.13L193.68 400.03L177.6 391.58L161.52 400.03L164.59 382.13L151.58 369.45L169.56 366.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M263.2 338C284.19 338 301.2 355.01 301.2 376C301.2 396.99 284.19 414 263.2 414C242.21 414 225.2 396.99 225.2 376C225.2 355.01 242.21 338 263.2 338Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M263.2 350.54L271.24 366.83L289.22 369.45L276.21 382.13L279.28 400.03L263.2 391.58L247.12 400.03L250.19 382.13L237.18 369.45L255.16 366.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M348.8 338C369.79 338 386.8 355.01 386.8 376C386.8 396.99 369.79 414 348.8 414C327.81 414 310.8 396.99 310.8 376C310.8 355.01 327.81 338 348.8 338Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M348.8 350.54L356.84 366.83L374.82 369.45L361.81 382.13L364.88 400.03L348.8 391.58L332.72 400.03L335.79 382.13L322.78 369.45L340.76 366.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M434.4 338C455.39 338 472.4 355.01 472.4 376C472.4 396.99 455.39 414 434.4 414C413.41 414 396.4 396.99 396.4 376C396.4 355.01 413.41 338 434.4 338Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M434.4 350.54L442.44 366.83L460.42 369.45L447.41 382.13L450.48 400.03L434.4 391.58L418.32 400.03L421.39 382.13L408.38 369.45L426.36 366.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M520 338C540.99 338 558 355.01 558 376C558 396.99 540.99 414 520 414C499.01 414 482 396.99 482 376C482 355.01 499.01 338 520 338Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M520 350.54L528.04 366.83L546.02 369.45L533.01 382.13L536.08 400.03L520 391.58L503.92 400.03L506.99 382.13L493.98 369.45L511.96 366.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M92 420C112.99 420 130 437.01 130 458C130 478.99 112.99 496 92 496C71.01 496 54 478.99 54 458C54 437.01 71.01 420 92 420Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M92 432.54L100.04 448.83L118.02 451.45L105.01 464.13L108.08 482.03L92 473.58L75.92 482.03L78.99 464.13L65.98 451.45L83.96 448.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M177.6 420C198.59 420 215.6 437.01 215.6 458C215.6 478.99 198.59 496 177.6 496C156.61 496 139.6 478.99 139.6 458C139.6 437.01 156.61 420 177.6 420Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M177.6 432.54L185.64 448.83L203.62 451.45L190.61 464.13L193.68 482.03L177.6 473.58L161.52 482.03L164.59 464.13L151.58 451.45L169.56 448.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M263.2 420C284.19 420 301.2 437.01 301.2 458C301.2 478.99 284.19 496 263.2 496C242.21 496 225.2 478.99 225.2 458C225.2 437.01 242.21 420 263.2 420Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M263.2 432.54L271.24 448.83L289.22 451.45L276.21 464.13L279.28 482.03L263.2 473.58L247.12 482.03L250.19 464.13L237.18 451.45L255.16 448.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M348.8 420C369.79 420 386.8 437.01 386.8 458C386.8 478.99 369.79 496 348.8 496C327.81 496 310.8 478.99 310.8 458C310.8 437.01 327.81 420 348.8 420Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M348.8 432.54L356.84 448.83L374.82 451.45L361.81 464.13L364.88 482.03L348.8 473.58L332.72 482.03L335.79 464.13L322.78 451.45L340.76 448.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M434.4 420C455.39 420 472.4 437.01 472.4 458C472.4 478.99 455.39 496 434.4 496C413.41 496 396.4 478.99 396.4 458C396.4 437.01 413.41 420 434.4 420Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M434.4 432.54L442.44 448.83L460.42 451.45L447.41 464.13L450.48 482.03L434.4 473.58L418.32 482.03L421.39 464.13L408.38 451.45L426.36 448.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M520 420C540.99 420 558 437.01 558 458C558 478.99 540.99 496 520 496C499.01 496 482 478.99 482 458C482 437.01 499.01 420 520 420Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M520 432.54L528.04 448.83L546.02 451.45L533.01 464.13L536.08 482.03L520 473.58L503.92 482.03L506.99 464.13L493.98 451.45L511.96 448.83Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<text x="54" y="520" font-size="13" font-weight="700" fill="#000000" stroke="none">Cut out the reward cards</text>
+<text x="216" y="520" font-size="11" fill="#4c4c4c" stroke="none">Draw, write or glue a picture of a reward on each.</text>
+<path d="M54 628L150 628L150 532L54 532Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M156 628L252 628L252 532L156 532Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M258 628L354 628L354 532L258 532Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M360 628L456 628L456 532L360 532Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M462 628L558 628L558 532L462 532Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="54" y="746" font-size="10" fill="#4c4c4c" stroke="none">Free to print and copy for home, classroom and therapy.</text>
+<text x="485.18" y="746" font-size="10" fill="#4c4c4c" stroke="none">token-board.app</text>
+</svg>

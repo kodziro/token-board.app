@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="46 42 520 264" width="520" height="264" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica, Arial, sans-serif">
+<title>A token board with 3 of 5 stars earned</title>
+<rect x="46" y="42" width="520" height="264" fill="#fff"/>
+<path d="M54 298L558 298L558 50L54 50Z" stroke="#737373" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="72" y="90" font-size="24" font-weight="700" fill="#000000" stroke="none">I am working for:</text>
+<text x="72" y="116" font-size="12" fill="#4c4c4c" stroke="none">Name</text>
+<path d="M108 118L324 118" stroke="#4c4c4c" stroke-width="1"/>
+<text x="72" y="146" font-size="12" fill="#4c4c4c" stroke="none">I earn a star when I</text>
+<path d="M184 148L414 148" stroke="#4c4c4c" stroke-width="1"/>
+<path d="M436 168L540 168L540 64L436 64Z" stroke="#000000" stroke-width="2"/>
+<path d="M458 150L518 150L518 110L458 110Z" stroke="#000000" stroke-width="1.5" fill="#73adfa"/>
+<path d="M453 110L523 110L523 96L453 96Z" stroke="#000000" stroke-width="1.5" fill="#73adfa"/>
+<path d="M482 150L494 150L494 96L482 96Z" stroke="#000000" stroke-width="1.5" fill="#ed6b6b"/>
+<path d="M488 96C480 74 456 76 464 90C468 96 480 96 488 96Z" stroke="#000000" stroke-width="1.5" fill="#ed6b6b"/>
+<path d="M488 96C496 74 520 76 512 90C508 96 496 96 488 96Z" stroke="#000000" stroke-width="1.5" fill="#ed6b6b"/>
+<path d="M114 192C137.2 192 156 210.8 156 234C156 257.2 137.2 276 114 276C90.8 276 72 257.2 72 234C72 210.8 90.8 192 114 192Z" stroke="#000000" stroke-width="2"/>
+<path d="M114 205.76L122.89 223.77L142.76 226.66L128.38 240.67L131.77 260.46L114 251.12L96.23 260.46L99.62 240.67L85.24 226.66L105.11 223.77Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M210 192C233.2 192 252 210.8 252 234C252 257.2 233.2 276 210 276C186.8 276 168 257.2 168 234C168 210.8 186.8 192 210 192Z" stroke="#000000" stroke-width="2"/>
+<path d="M210 205.76L218.89 223.77L238.76 226.66L224.38 240.67L227.77 260.46L210 251.12L192.23 260.46L195.62 240.67L181.24 226.66L201.11 223.77Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M306 192C329.2 192 348 210.8 348 234C348 257.2 329.2 276 306 276C282.8 276 264 257.2 264 234C264 210.8 282.8 192 306 192Z" stroke="#000000" stroke-width="2"/>
+<path d="M306 205.76L314.89 223.77L334.76 226.66L320.38 240.67L323.77 260.46L306 251.12L288.23 260.46L291.62 240.67L277.24 226.66L297.11 223.77Z" stroke="#000000" stroke-width="1.5" fill="#ffd14c"/>
+<path d="M402 192C425.2 192 444 210.8 444 234C444 257.2 425.2 276 402 276C378.8 276 360 257.2 360 234C360 210.8 378.8 192 402 192Z" stroke="#000000" stroke-width="2"/>
+<text x="397.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">4</text>
+<path d="M498 192C521.2 192 540 210.8 540 234C540 257.2 521.2 276 498 276C474.8 276 456 257.2 456 234C456 210.8 474.8 192 498 192Z" stroke="#000000" stroke-width="2"/>
+<text x="493.27" y="240" font-size="17" fill="#8c8c8c" stroke="none">5</text>
+</svg>

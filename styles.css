@@ -216,3 +216,33 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;let
 .differs-note{color:var(--ink-soft)}
 .differs-note a{font-weight:800}
 @media(min-width:640px){.facts{grid-template-columns:150px 1fr;gap:12px 22px}.facts dt{margin-top:0}}
+
+/* free printable templates (guides/printable-token-board.html) */
+.tpl-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:22px 0 18px}
+@media(max-width:560px){.tpl-grid{grid-template-columns:1fr}}
+.tpl-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.tpl-card img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+.article .tpl-card h3{margin:16px 0 6px}
+.article .tpl-card p{flex:1;margin-bottom:14px}
+.article .tpl-note{font-size:.95rem}
+.tpl-example{margin:26px 0;text-align:center}
+.tpl-example img{display:block;margin:0 auto;width:100%;max-width:520px;height:auto;border:1px solid var(--line);border-radius:14px}
+.tpl-example figcaption{font-size:.92rem;color:var(--ink-soft);margin-top:8px}
+.article .cta-final p{color:#dfe6ff} /* .article p would make it dark on dark */
+.cta-final .cta-app{margin:22px auto 0;font-size:.95rem}
+.cta-final .cta-app a{color:#fff;font-weight:800}
+
+/* comparison table (guides/best-token-board-apps.html): scrolls sideways inside its own box on small screens */
+.cmp-wrap{overflow-x:auto;margin:18px 0;border:1px solid #dfe5f5;border-radius:16px;background:#fff}
+.cmp-wrap:focus-visible{outline:3px solid #3a55f0;outline-offset:2px}
+.cmp{width:100%;min-width:680px;border-collapse:collapse;font-size:.92rem;line-height:1.4}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #e8ecf8}
+.cmp thead th{background:#eef2ff;white-space:nowrap}
+.cmp th:first-child{position:sticky;left:0;background:#fff;box-shadow:1px 0 0 #e8ecf8}
+.cmp thead th:first-child{background:#eef2ff}
+.article .cmp-hint{display:none}
+@media (max-width:725px){
+  .article .cmp-hint{display:block;margin:0 0 8px;font-size:.92rem;font-weight:700}
+  .cmp th:first-child{width:124px;min-width:124px}
+}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}

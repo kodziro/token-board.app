@@ -15,12 +15,16 @@
     referrer host (may be token-board.app for internal navigation). No query
     strings, no full URLs, nothing personal.
   - position comes from the link's data-td-position attribute (nav, hero,
-    demo, download, faq, cta, footer, guide-cta).
+    demo, download, faq, cta, footer, guide-cta, guide-list).
   - Second signal, "crosslink-click": one per click on a link to one of our
     other sites. Such a link carries data-out (first-then | visual-schedule |
     kidstimer | keepquiet) and data-td-position. Payload { page, position, target, source,
     path, referrer }. It never changes "appstore-click": App Store links have
     no data-out, and a data-out link is never an App Store link.
+  - Third signal, "printable-download" (2026-12-28): one per click on the
+    download link of a printable PDF (guides/printable-token-board.html). Such
+    a link carries data-printable with a fixed name from PRINTABLES; any other
+    name sends nothing. Payload { file, page }, two fixed values.
   - Pageviews are still sent by the separate Web SDK tag in <head>; this file
     does not touch them.
   - Navigation is never blocked or delayed: the click handler only fires a
@@ -34,6 +38,7 @@
   var APP_ID = 'C2A6027C-00E1-4CC9-9FD5-C7A238880FF4';
   var SDK_URL = './vendor/telemetrydeck-sdk-2.0.4.js'; // relative to THIS module (assets/), so it works from / and /guides/
   var CROSSLINK_TARGETS = { 'first-then': 1, 'visual-schedule': 1, 'kidstimer': 1, 'keepquiet': 1 };
+  var PRINTABLES = { 'token-board-5': 1, 'token-board-10': 1 };
   var td = null;
 
   function pageSlug() {
@@ -117,6 +122,13 @@
           referrer: referrerHost() || 'none'
         }).catch(function () {});
       } catch (e) {}
+      return;
+    }
+    var printable = target.closest('a[data-printable]');
+    if (printable) {
+      var file = printable.getAttribute('data-printable');
+      if (!Object.prototype.hasOwnProperty.call(PRINTABLES, file)) return;
+      try { td.signal('printable-download', { file: file, page: pageSlug() }).catch(function () {}); } catch (e) {}
       return;
     }
     var link = target.closest('a[href*="id6752328327"]');
