@@ -5,19 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1E2A44">
 <title>Free Online Token Board Maker – ABA, Classroom &amp; Home | Token Board</title>
-<meta name="description" content="Free online token board maker for ABA therapy, classrooms and home: make a board in seconds and tap to earn tokens. Nothing uploaded, no accounts, no ads.">
+<meta name="description" content="Free online token board maker for ABA therapy, classrooms and home: tap to earn tokens, then give the reward. Nothing uploaded, no accounts, no ads.">
 <link rel="canonical" href="https://token-board.app/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Token Board">
 <meta property="og:title" content="Free Online Token Board Maker – ABA, Classroom &amp; Home">
-<meta property="og:description" content="Free online token board maker for ABA therapy, classrooms and home: make a board in seconds and tap to earn tokens. Nothing uploaded, no accounts, no ads.">
+<meta property="og:description" content="Free online token board maker for ABA therapy, classrooms and home: tap to earn tokens, then give the reward. Nothing uploaded, no accounts, no ads.">
 <meta property="og:url" content="https://token-board.app/">
-<meta property="og:image" content="https://token-board.app/assets/screenshot-1.jpg">
+<meta property="og:image" content="https://token-board.app/assets/online-token-board-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free Online Token Board for Kids: a board with five of ten stars and a gift">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free Online Token Board Maker – ABA, Classroom &amp; Home">
-<meta name="twitter:description" content="Free online token board maker for ABA therapy, classrooms and home: make a board in seconds and tap to earn tokens. Nothing uploaded, no accounts, no ads.">
-<meta name="twitter:image" content="https://token-board.app/assets/screenshot-1.jpg">
+<meta name="twitter:description" content="Free online token board maker for ABA therapy, classrooms and home: tap to earn tokens, then give the reward. Nothing uploaded, no accounts, no ads.">
+<meta name="twitter:image" content="https://token-board.app/assets/online-token-board-share.png">
+<meta name="twitter:image:alt" content="Free Online Token Board for Kids: a board with five of ten stars and a gift">
 <link rel="icon" type="image/jpeg" href="assets/icon.jpg">
 <link rel="apple-touch-icon" href="assets/icon.jpg">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fredoka-latin.woff2" crossorigin>
@@ -101,6 +106,64 @@ body{font-family:"Nunito",system-ui,-apple-system,sans-serif;color:var(--tb-navy
 <link rel="preload" as="style" href="tool.css?v=20261127a">
 <link rel="stylesheet" href="tool.css?v=20261127a" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="tool.css?v=20261127a"></noscript>
+<link rel="stylesheet" href="home.css?v=20261229a" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="home.css?v=20261229a"></noscript>
+<style>
+/* Copy of the size rules of home.css, so heights are right before that file arrives. Change both together. */
+.lp-how{scroll-margin-top:27px}
+.lp-row{scroll-margin-top:75px}
+.lp-row h2,.lp-how h2{text-wrap:balance}
+.lp-text p,.lp-points li,.lp-how-t,.lp-how-note{text-wrap:pretty}
+.lp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;margin-top:16px}
+.lp-head{grid-column:1;grid-row:1;align-self:end}
+.lp-text{grid-column:1;grid-row:2;align-self:start}
+.lp-row>.lp-pic{grid-column:2;grid-row:1/3;align-self:center}
+.lp-row+.lp-row{margin-top:64px}
+.lp-text p{max-width:60ch}
+.tb-section .lp-label{margin:0 0 6px;font-size:.75rem}
+.lp-points{list-style:none;max-width:60ch;margin:0;padding:0;display:grid;gap:6px;font-size:.98rem;line-height:1.4}
+.lp-points li{padding-left:1.625rem}
+.lp-pic{margin:0}
+.lp-pic img{display:block;width:100%;height:auto;border:1px solid var(--tb-ring)}
+.lp-badge{display:inline-block;margin:0 0 10px;padding:6px 12px;font-weight:800;font-size:.85rem;line-height:1.3}
+.lp-how-pic{display:block;aspect-ratio:1098/632;overflow:hidden}
+.lp-how-pic img{display:block;width:100%;height:100%;object-fit:cover}
+.lp-end{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:48px}
+.lp-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.05rem}
+.lp-link{font-weight:700}
+.lp-maker .lp-link,.lp-how .lp-link{white-space:nowrap}
+.tb-section .lp-maker{margin:0}
+.lp-text>:last-child{margin-bottom:0}
+.lp-how-steps{list-style:none;margin:0;padding:0;display:grid}
+.lp-how-n{flex:0 0 34px;width:34px;height:34px}
+.lp-how-steps h3{margin:0;font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.2rem;line-height:1.2}
+.lp-how-steps .lp-how-t{margin:0;font-size:.98rem;max-width:60ch}
+.lp-how .lp-how-note{margin:0 0 12px;max-width:60ch}
+.lp-how-b .lp-how-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-bottom:22px}
+.lp-how-b .lp-how-step{display:grid;grid-row:span 3;grid-template-rows:subgrid;gap:12px}
+.lp-how-b .lp-how-h{display:flex;align-items:center;gap:10px;min-height:34px}
+.lp-how-b .lp-how-pic{width:100%;max-width:256px}
+@media(max-width:1100px){.lp-how-b .lp-how-pic{max-width:272px}}
+@media(min-width:701px) and (max-width:960px){.lp-how-b h3{max-width:9.7rem}}
+@media(max-width:800px){
+  .lp-row{grid-template-columns:minmax(0,1fr);gap:0;margin-top:0}
+  .lp-head,.lp-text,.lp-row>.lp-pic{grid-column:auto;grid-row:auto;align-self:auto}
+  .lp-row h2{margin-bottom:12px}
+  .lp-text{margin-top:14px}
+  .lp-row+.lp-row,.lp-end{margin-top:40px}
+  .lp-pic{max-width:520px}
+}
+@media(max-width:700px){
+  .lp-how-b .lp-how-steps{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:18px}
+  .lp-how-b .lp-how-step{grid-row:auto;grid-template-columns:34px minmax(0,1fr) 128px;grid-template-rows:auto auto;gap:8px 12px;padding-bottom:20px}
+  .lp-how-b .lp-how-step:last-child{padding-bottom:0}
+  .lp-how-b .lp-how-h{display:contents}
+  .lp-how-b h3{grid-column:2;grid-row:1;padding-top:5px}
+  .lp-how-b .lp-how-pic{grid-column:3;grid-row:1}
+  .lp-how-b .lp-how-t{grid-column:2/-1;grid-row:2}
+}
+@media(max-width:359px){.lp-how-b .lp-how-step{grid-template-columns:34px minmax(0,1fr) 96px}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -178,17 +241,17 @@ body{font-family:"Nunito",system-ui,-apple-system,sans-serif;color:var(--tb-navy
   },
   "publisher": { "@type": "Organization", "@id": "https://token-board.app/#organization", "name": "Apps for Parents" },
   "dateModified": "2026-12-29T12:00:00+01:00",
-  "description": "A free token board that runs in the browser: a child earns a token for each success and trades a full board for a reward chosen in advance. Pick a token goal of 3, 5 or 10 and a reward. More boards, other token goals, icons, backgrounds, rewards and your own photos are extras in an optional one-time unlock. Nothing is uploaded and no account is needed.",
+  "description": "A free token board that runs in the browser: a child earns a token for each success and trades a full board for a reward chosen in advance. Pick a token goal of 3, 5 or 10 and type the reward into the board name. More boards, other token goals, icons, backgrounds, rewards and your own photos are extras in an optional one-time unlock. Nothing is uploaded and no account is needed.",
   "featureList": [
     "Token goal of 3, 5 or 10 (any goal from 3 to 100 as an extra)",
-    "Emoji tokens: tap a slot to earn, tap again to remove",
-    "Visual reward picker",
+    "Emoji tokens: tap a circle to earn, tap again to remove",
+    "Reward: type it into the board name; the free board shows a gift picture",
     "Celebration with confetti when the board is full",
     "Works on any screen: laptop, Chromebook, iPad, phone, interactive whiteboard, or shared in Zoom / Google Meet",
     "Nothing is uploaded: the board stays in the browser, no account, no ads",
     "Optional one-time unlock ($19.99 plus tax where applicable, no subscription): your own photos, up to 20 boards, any token goal from 3 to 100, and all 59 rewards, 23 token icons and 8 backgrounds"
   ],
-  "image": "https://token-board.app/assets/screenshot-1.jpg"
+  "image": "https://token-board.app/assets/online-token-board-share.png"
 }
 </script>
 <script type="application/ld+json">
@@ -245,6 +308,22 @@ body{font-family:"Nunito",system-ui,-apple-system,sans-serif;color:var(--tb-navy
     },
     {
       "@type": "Question",
+      "name": "Should I take tokens away?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Generally no. Once a child has earned a token, let them keep it. Taking tokens away should be a deliberate choice, best made with a BCBA. On this board, tap a token a second time only to fix a mistake. Our guide on how to use a token board has more on this."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we stop using the token board over time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Step by step. Ask for a little more before each reward: 5 tokens instead of 3, and later 10. Let praise and everyday rewards slowly take over. Our guide on how to use a token board explains how to fade the board."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "How do I pick a reward (reinforcer)?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -264,7 +343,7 @@ body{font-family:"Nunito",system-ui,-apple-system,sans-serif;color:var(--tb-navy
       "name": "Does it work in teletherapy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Share the browser tab or window in Zoom or Google Meet, tap the slots on your side, and the child sees each token appear. Turn on \"share sound\" in the sharing dialog so the child also hears the tone and the celebration."
+        "text": "Yes. Share the browser tab or window in Zoom or Google Meet, tap the circles on your side, and the child sees each token appear. Turn on \"share sound\" in the sharing dialog so the child also hears the tone and the celebration."
       }
     },
     {
@@ -361,6 +440,7 @@ p.delete('unlock');p.delete('k');p.delete('src');var q=p.toString();history.repl
 <script type="module" src="assets/appstore-click.js?v=20261228a"></script>
 <link rel="modulepreload" href="assets/tool-signals.js?v=20261121a">
 <script type="module" src="tool.js?v=20261127a"></script>
+<script type="module" src="assets/home-signals.js?v=20261229b"></script>
 </head>
 <body>
 <a class="tb-skip" href="#board">Skip to the board</a>
@@ -485,14 +565,26 @@ p.delete('unlock');p.delete('k');p.delete('src');var q=p.toString();history.repl
   <input type="file" accept="image/*" id="tb-photo-input" class="tb-sr" tabindex="-1" aria-hidden="true">
 </section>
 
-<section id="how" class="tb-section tb-wrap">
-  <h2>How to use the token board</h2>
-  <ol class="tb-steps">
-    <li class="tb-step"><span class="tb-step-n">1</span><h3>Pick the reward</h3><p>Tap the 🎨 Style button at the top right and choose a reward. Tell the child what they are working for: "Ten stars, then the tablet."</p></li>
-    <li class="tb-step"><span class="tb-step-n">2</span><h3>Tap a slot for each success</h3><p>Tap any empty slot to add a token, in any order. Tapped one by mistake? Tap it again to remove it.</p></li>
-    <li class="tb-step"><span class="tb-step-n">3</span><h3>Board full → give the reward</h3><p>When the last slot fills, the board says "You did it!". Give the reward, then tap "Hooray!" to reset the board.</p></li>
+<section id="how" class="tb-section tb-wrap lp-how lp-how-b">
+  <h2>How to use the online token board</h2>
+  <ol class="lp-how-steps">
+    <li class="lp-how-step">
+      <div class="lp-how-h"><span class="lp-how-n">1</span><h3>Name the reward</h3></div>
+      <span class="lp-how-pic"><img src="assets/online-token-board-5-empty.webp" width="1098" height="632" alt="Token board with the name I am working for the tablet and five empty circles" loading="lazy" decoding="async"></span>
+      <p class="lp-how-t">Agree on it with the child. Then tap "I am working for" on the board and add the reward: "I&nbsp;am working for the tablet." The free board has stars and a gift picture; other pictures and your own photos come with the one-time unlock.</p>
+    </li>
+    <li class="lp-how-step">
+      <div class="lp-how-h"><span class="lp-how-n">2</span><h3>Tap a circle for each success</h3></div>
+      <span class="lp-how-pic"><img src="assets/online-token-board-5-three-stars.webp" width="1098" height="632" alt="The same board with three stars and two empty circles" loading="lazy" decoding="async"></span>
+      <p class="lp-how-t">You and the child can both see how many are left. Tapped one by mistake? Tap it again. Want 3 or 5 circles instead of 10? Open 🎨&nbsp;Style.</p>
+    </li>
+    <li class="lp-how-step">
+      <div class="lp-how-h"><span class="lp-how-n">3</span><h3>Board full? Give the reward</h3></div>
+      <span class="lp-how-pic"><img src="assets/online-token-board-celebration.webp" width="1098" height="632" alt="Celebration screen: a gift and the words You did it! Goal reached" loading="lazy" decoding="async"></span>
+      <p class="lp-how-t">The board says "You did it!" and shows a gift. Give the real reward, then tap "Hooray!" to clear the stars.</p>
+    </li>
   </ol>
-  <p class="tb-note">Works on any screen: laptop, Chromebook, iPad, phone, interactive whiteboard, or shared in Zoom / Google Meet.</p>
+  <p class="lp-how-note">Works on any screen: laptop, Chromebook, iPad, phone, interactive whiteboard, or shared in Zoom / Google Meet. <a class="lp-link" href="#board">Use the free board ↑</a></p>
 </section>
 
 <section id="pricing" class="tb-section tb-wrap tbu-pricing" aria-labelledby="pricing-title">
@@ -549,6 +641,40 @@ p.delete('unlock');p.delete('k');p.delete('src');var q=p.toString();history.repl
   <p class="tbu-fine">Web version only — the iPhone, iPad and Mac app is sold separately in the App Store. Price in USD, plus tax where applicable. Your license key is shown after payment and sent by email. Charged by Link (Stripe). Full refund on request within 14 days of the purchase. <a href="terms.html" target="_blank" rel="noopener">Terms</a> · <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></p>
 </section>
 
+<section class="tb-section tb-wrap lp-block" id="features">
+  <div class="lp-row" id="ready">
+    <div class="lp-head"><h2>When the child is ready and the board is somewhere else</h2></div>
+    <figure class="lp-pic"><picture><source media="(max-width:440px),(min-width:801px) and (max-width:940px)" srcset="assets/online-token-board-10-stars-phone.webp" width="1098" height="842"><img class="lp-pic-board" src="assets/online-token-board-10-stars.webp" width="1120" height="731" loading="lazy" decoding="async" alt="Token board with five of ten stars and the line Your board is saved on this device"></picture></figure>
+    <div class="lp-text">
+      <p>This token board is a web page. Open it in the browser on the phone, iPad or computer you have with you, in a session, in class or at home. You need an internet connection. Therapists, teachers and parents all get the same free board. There is nothing to print, cut or laminate.</p>
+      <p class="lp-second">Reload the page and your stars are still there, in the same browser on the same device.</p>
+    </div>
+  </div>
+  <div class="lp-row" id="fullscreen">
+    <div class="lp-head"><p class="lp-label">Fullscreen</p><h2>Hide the page, keep the board</h2></div>
+    <figure class="lp-pic"><img src="assets/online-token-board-fullscreen.webp" width="1536" height="840" loading="lazy" decoding="async" alt="Fullscreen: only the token board with six stars and an Exit button"></figure>
+    <div class="lp-text">
+      <p>Tap the fullscreen button at the top left. The title, the menu and the other buttons go away, and the board stays. Tap the same button again to come back. This is not a child lock: a child can tap the button too. On an iPhone, the browser's own bars may stay.</p>
+      <ul class="lp-points">
+        <li>To keep it quiet, switch the sound off in 🎨&nbsp;Style before you start.</li>
+        <li>If your device is set to reduce motion, a full board shows no confetti.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="lp-row" id="extras">
+    <div class="lp-head"><h2>What the unlock changes on the board</h2></div>
+    <figure class="lp-pic"><figcaption class="lp-badge">With the one-time unlock</figcaption><img src="assets/online-token-board-unlock-example.webp" width="1240" height="830" loading="lazy" decoding="async" alt="Token board with six rocket tokens and an ice cream reward on a light blue background"></figure>
+    <div class="lp-text">
+      <p>The board works the same way. With the one-time unlock you can swap the star, the gift and the background color, or use your own photos as the reward and the background. More boards and other token goals are part of it too. The full list is in the pricing section above. The free board keeps its star, its gift and its white background.</p>
+      <p class="lp-second">You can use the unlock on the other devices you use yourself, but your boards do not move with it. Boards and photos stay in the browser where you made them.</p>
+    </div>
+  </div>
+  <div class="lp-end">
+    <a class="lp-btn" href="#board">Use the free board ↑</a>
+    <p class="lp-maker">Made by Natalia Jakubczyk-Gajewska, founder of Apps for Parents. <a class="lp-link" href="about.html">About Token Board →</a></p>
+  </div>
+</section>
+
 <section id="faq" class="tb-section tb-wrap tb-faq">
   <h2>Frequently asked questions</h2>
   <details id="faq-what" open>
@@ -558,6 +684,14 @@ p.delete('unlock');p.delete('k');p.delete('src');var q=p.toString();history.repl
   <details id="faq-tokens">
     <summary>How many tokens should I start with?</summary>
     <p>Start with 3 to 5 tokens for a beginner, and 10 for most kids who already know the system. Set the goal with the 🎨 Style button at the top right (Token goal): tap 3, 5 or 10; any other number from 3 to 100 is part of the one-time unlock. The first reward should come quickly, then you can raise the goal. If even 3 tokens are too many, use a First-Then board (one task, then the reward), for example our free <a data-out="first-then" data-td-position="faq" href="https://first-then.app/" rel="noopener">First Then Board</a>.</p>
+  </details>
+  <details id="faq-take-away">
+    <summary>Should I take tokens away?</summary>
+    <p>Generally no. Once a child has earned a token, let them keep it. Taking tokens away should be a deliberate choice, best made with a BCBA. On this board, tap a token a second time only to fix a mistake. Our guide on <a href="guides/how-to-use-a-token-board.html">how to use a token board</a> has more on this.</p>
+  </details>
+  <details id="faq-stop">
+    <summary>How do we stop using the token board over time?</summary>
+    <p>Step by step. Ask for a little more before each reward: 5 tokens instead of 3, and later 10. Let praise and everyday rewards slowly take over. Our guide on <a href="guides/how-to-use-a-token-board.html">how to use a token board</a> explains how to fade the board.</p>
   </details>
   <details id="faq-reward">
     <summary>How do I pick a reward (reinforcer)?</summary>
@@ -569,7 +703,7 @@ p.delete('unlock');p.delete('k');p.delete('src');var q=p.toString();history.repl
   </details>
   <details id="faq-teletherapy">
     <summary>Does it work in teletherapy?</summary>
-    <p>Yes. Share the browser tab or window in Zoom or Google Meet, tap the slots on your side, and the child sees each token appear. Turn on "share sound" in the sharing dialog so the child also hears the tone and the celebration.</p>
+    <p>Yes. <a href="teletherapy.html">Share the browser tab or window in Zoom or Google Meet</a>, tap the circles on your side, and the child sees each token appear. Turn on "share sound" in the sharing dialog so the child also hears the tone and the celebration.</p>
   </details>
   <details id="faq-free">
     <summary>Is it free?</summary>
@@ -618,7 +752,7 @@ p.delete('unlock');p.delete('k');p.delete('src');var q=p.toString();history.repl
   <div class="tb-app-grid">
     <div class="tb-app-intro">
       <img class="tb-app-icon" src="assets/icon-160.jpg" alt="Token Board: ABA Reward Chart app icon" width="80" height="80" loading="lazy">
-      <p><strong>Token Board: ABA Reward Chart</strong> is the same idea as an app for iPhone, iPad and Mac. The web board is the quick version; the app adds many saved boards, a board per child, and more icons and rewards.</p>
+      <p><strong>Token Board: ABA Reward Chart</strong> is the same idea as an app for iPhone, iPad and Mac. It works offline and has 40+ token icons. Rewards come from the built-in library or from your own photos.</p>
       <p class="tb-app-ctas"><a class="tb-btn-store" data-td-position="app-section" href="https://apps.apple.com/app/apple-store/id6752328327?pt=118868513&amp;ct=webnew&amp;mt=8" rel="noopener">Download on the App Store</a> <a class="tb-app-more" href="app.html">More about the app →</a></p>
     </div>
     <dl class="tb-facts">

@@ -1,0 +1,89 @@
+/* Home page only (index.html): the sections #how and #features. Loaded late, like tool.css.
+   Its size rules are also inline in the <head> of index.html, so heights are right before this file arrives.
+   Change both together, and give this file a new ?v= in index.html. */
+/* tokens */
+:root{
+  --lp-blue:#1F6FD1;          /* links, label, ticks, focus ring */
+  --lp-soft:#4A5480;          /* second text, as .tb-note */
+  --lp-unlock-ink:#6A3DE8;    /* badge only */
+  --lp-unlock-tint:#F2EDFF;   /* badge only; new: #7C4DFF 10 % on white */
+}
+/* rows (#ready, #fullscreen, #extras): the space is a margin, so one scroll-margin-top works for all three */
+/* HTML order = phone order: .lp-head (label, h2), .lp-pic (badge, picture), .lp-text. Wide screens: head and text left, picture right */
+.lp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;margin-top:16px;scroll-margin-top:75px}
+.lp-head{grid-column:1;grid-row:1;align-self:end}
+.lp-text{grid-column:1;grid-row:2;align-self:start}
+.lp-row>.lp-pic{grid-column:2;grid-row:1/3;align-self:center}
+.lp-row+.lp-row{margin-top:64px}
+.lp-text p{max-width:60ch}
+.lp-text .lp-second{color:var(--lp-soft)}
+.tb-section .lp-label{margin:0 0 6px;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--lp-blue)}
+.lp-points{list-style:none;max-width:60ch;margin:0;padding:0;display:grid;gap:6px;font-size:.98rem;line-height:1.4}
+.lp-points li{position:relative;padding-left:1.625rem}
+.lp-points li::before{content:"✓";position:absolute;left:2px;top:0;font-weight:800;color:var(--lp-blue)}
+/* pictures and badge */
+.lp-pic{margin:0}
+.lp-pic img{display:block;width:100%;height:auto;border:1px solid var(--tb-ring);border-radius:18px}
+/* a picture cropped exactly at the edge of the board: the board is the frame */
+.lp-pic .lp-pic-board{border-radius:26px}
+/* where the phone file shows (same two ranges as its <source>), the corners grow with the picture, so no grey shadow shows in them */
+@media(max-width:440px),(min-width:801px) and (max-width:940px){.lp-pic .lp-pic-board{border-radius:7.7% / 10%}}
+.lp-badge{display:inline-block;margin:0 0 10px;padding:6px 12px;border-radius:999px;background:var(--lp-unlock-tint);color:var(--lp-unlock-ink);font-weight:800;font-size:.85rem;line-height:1.3}
+/* picture of a step in #how: one shape for all three, cropped at the edge of the board. Width: the #how rules below */
+.lp-how-pic{display:block;position:relative;aspect-ratio:1098/632;overflow:hidden;border:1px solid var(--tb-ring);border-radius:20px;background:#fff}
+.lp-how-pic img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.lp-how-pic{border-radius:10px}}
+/* end of the block: button and maker line */
+.lp-end{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:48px}
+.lp-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--tb-navy);color:#fff;font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.05rem;text-decoration:none}
+.lp-btn:hover{background:#2b3a5c}
+.tb-section .lp-maker{margin:0;color:var(--lp-soft)}
+/* text links: maker line, and "Use the free board ↑" in #how */
+/* the ::after makes the area to tap about 44 px high at every width; it takes no space and the focus ring stays close to the words */
+.lp-link{position:relative;color:var(--lp-blue);font-weight:700;text-underline-offset:3px}
+.lp-link::after{content:"";position:absolute;inset:-11px 0}
+.lp-link:hover{color:#1A5FB4}
+.lp-btn:focus-visible,.lp-link:focus-visible{outline:3px solid var(--lp-blue);outline-offset:3px}
+@media(max-width:800px){
+  .lp-row{grid-template-columns:minmax(0,1fr);gap:0;margin-top:0}
+  .lp-head,.lp-text,.lp-row>.lp-pic{grid-column:auto;grid-row:auto;align-self:auto}
+  .lp-row h2{margin-bottom:12px}
+  .lp-text{margin-top:14px}
+  .lp-row+.lp-row,.lp-end{margin-top:40px}
+  .lp-pic{max-width:520px}
+}
+/* ===== How to use (#how). Frame of the pictures: .lp-how-pic above ===== */
+.lp-how{scroll-margin-top:27px} /* + 48 px padding = 75 px, as the rows: a jump to #how lands with the headline clear of the header */
+.lp-how h2{text-wrap:balance}
+.lp-how-t,.lp-how-note{text-wrap:pretty}
+.lp-how-steps{list-style:none;margin:0;padding:0;display:grid}
+.lp-how-n{display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--tb-accent);color:var(--tb-navy);font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.1rem;line-height:1}
+.lp-how-steps h3{margin:0;font-family:"Fredoka",system-ui,sans-serif;font-weight:600;font-size:1.2rem;line-height:1.2}
+.lp-how-steps .lp-how-t{margin:0;font-size:.98rem;max-width:60ch}
+.lp-how .lp-how-note{margin:0 0 12px;color:var(--lp-soft);max-width:60ch}
+.lp-how .lp-link{white-space:nowrap}
+/* one line, three pictures */
+.lp-how-b .lp-how-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-bottom:22px}
+.lp-how-b .lp-how-step{display:grid;grid-row:span 3;grid-template-rows:subgrid;gap:12px;position:relative}
+.lp-how-b .lp-how-h{display:flex;align-items:center;gap:10px;min-height:34px}
+.lp-how-b .lp-how-step:not(:last-child) .lp-how-h::after{content:"";flex:1 1 0;min-width:0;height:2px;margin-right:-22px;background:var(--tb-ring)}
+.lp-how-b .lp-how-pic{width:100%;max-width:256px}
+@media(max-width:1100px){.lp-how-b .lp-how-pic{max-width:272px}}
+@media(min-width:701px) and (max-width:960px){.lp-how-b h3{max-width:9.7rem}} /* two short lines, so the line to the next number stays visible */
+@media(max-width:700px){
+  .lp-how-b .lp-how-steps{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:18px}
+  .lp-how-b .lp-how-step{grid-row:auto;grid-template-columns:34px minmax(0,1fr) 128px;grid-template-rows:auto auto;gap:8px 12px;padding-bottom:20px}
+  .lp-how-b .lp-how-step:last-child{padding-bottom:0}
+  .lp-how-b .lp-how-h{display:contents}
+  .lp-how-b .lp-how-n{grid-column:1;grid-row:1;position:relative;z-index:1}
+  .lp-how-b h3{grid-column:2;grid-row:1;padding-top:5px}
+  .lp-how-b .lp-how-pic{grid-column:3;grid-row:1}
+  .lp-how-b .lp-how-t{grid-column:2/-1;grid-row:2}
+  .lp-how-b .lp-how-step:not(:last-child) .lp-how-h::after{position:absolute;left:16px;top:34px;bottom:0;width:2px;height:auto;margin:0}
+}
+@media(max-width:359px){.lp-how-b .lp-how-step{grid-template-columns:34px minmax(0,1fr) 96px}} /* very small phones: room for the step title */
+/* ===== Features (#ready, #fullscreen, #extras) ===== */
+.lp-row h2{text-wrap:balance}
+.lp-text p,.lp-points li{text-wrap:pretty}
+.lp-maker .lp-link{white-space:nowrap}
+.lp-text>:last-child{margin-bottom:0}
