@@ -25,7 +25,7 @@ App Store: https://apps.apple.com/app/apple-store/id6752328327?pt=118868513&ct=w
 - Ads: none. Anonymous usage statistics only, no ad tracking.
 - Parent controls: there is no parental gate; purchases go through Apple's standard purchase confirmation.
 - Works offline: yes. The app is picture-based, so no reading is required.
-- Ages: for children from about 2 to 12 and any learner in ABA therapy. App Store age rating 4+. Rated 4.4 / 5 stars from 34 App Store ratings.
+- Ages: for children from about 2 to 12 and any learner in ABA therapy. App Store age rating 4+. Rated 4.3 / 5 stars from 35 App Store ratings.
 - Boards: 3 to 100 tokens per board, 40+ token icons, rewards from the built-in library or your own photo, a board per child or task, confetti when the board is full.
 - Languages: 7 — English, French, German, Italian, Polish, Portuguese and Spanish.
 - App size: 33.9 MB
